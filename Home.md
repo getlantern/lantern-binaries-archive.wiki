@@ -4,7 +4,7 @@
 
 [Windows 7及以上系统](https://linkify.me/gL4Ka2W)      [备用地址 Alternative address](https://linkify.me/gL4Ka2W)  
 
-[安卓版(4.1+) Android(4.1+)](https://play.google.com/store/apps/details?id=org.getlantern.lantern)               [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.apk)  [Google Play 下载 Download](https://play.google.com/store/apps/details?id=org.getlantern.lantern) 
+[安卓版(4.1+) Android(4.1+)](https://bit.ly/3iYaGOt)               [备用地址 Alternative address](https://bit.ly/3iYaGOt)  [Google Play 下载 Download](https://bit.ly/3iYaGOt) 
 
 [苹果电脑版(OS X 10.11 El Capitan及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.dmg)               [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.dmg) 
 
